@@ -51,7 +51,7 @@
 
           for (let i = 0; i < data.length; i++) {
             const next = (i + 1) % data.length;
-            const angle1 = (1 / data.lenght) * Math.PI * 2 - Math.PI / 2;
+            const angle1 = (i / data.length) * Math.PI * 2 - Math.PI / 2;
             const angle2 = (next / data.length) * Math.PI * 2 - Math.PI / 2;
 
             const r1 = radius + ((data[i] - 128) / 128) * 80;
